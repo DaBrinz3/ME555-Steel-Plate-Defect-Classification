@@ -32,7 +32,3 @@ Install dependencies:
 ```bash
 python -m pip install -r requirements.txt
 ```
-
-## Author
-Brinley Jordan | Duke University  
-ME 555 – AI for Materials Science | Fall 2026
