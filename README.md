@@ -16,7 +16,6 @@ This project investigates machine learning methods for classifying seven types o
 - `notebooks/` – Data analysis and machine learning
 - `figures/` – Generated visualizations
 - `results/` – Model evaluation results
-- `report/` – Final report
 
 ## Environment Setup
 ```bash
